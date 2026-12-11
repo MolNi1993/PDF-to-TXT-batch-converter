@@ -1,6 +1,31 @@
-# PDF to TXT batch converter
+<p align="center">
+  <img src="docs/icon.png" width="112" alt="PDF to TXT batch converter 应用图标">
+</p>
 
-[English](README.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · **中文** · [हिन्दी](README.hi.md)
+<h1 align="center">PDF to TXT batch converter</h1>
+
+<p align="center">
+  <b>将 PDF 文件中的文本提取为 TXT 文件——离线、批量。</b><br>
+  离线 · 批量 · 后台运行 · 11 种语言
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue"></a>
+  <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-3DDC84">
+  <a href="../../releases/latest"><img alt="Version 2.0" src="https://img.shields.io/badge/Version-2.0-success"></a>
+  <img alt="No internet permission" src="https://img.shields.io/badge/Internet-not%20required-lightgrey">
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> ·
+  <a href="README.fr.md">Français</a> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.ru.md">Русский</a> ·
+  <b>中文</b> ·
+  <a href="README.hi.md">हिन्दी</a>
+</p>
+
+---
 
 **PDF → TXT** 是一款 Android 应用，可提取 PDF 文件中嵌入的文本，并保存为 UTF-8 编码的 `.txt` 文件——可一次处理单个文件、多个文件或整个文件夹（包括子文件夹）。所有操作都在设备上完成：本应用没有网络访问权限。
 

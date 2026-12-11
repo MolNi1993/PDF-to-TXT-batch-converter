@@ -1,10 +1,35 @@
-# PDF to TXT batch converter
+<p align="center">
+  <img src="docs/icon.png" width="112" alt="Icône de l'application PDF to TXT batch converter">
+</p>
 
-[English](README.md) · **Français** · [Deutsch](README.de.md) · [Русский](README.ru.md) · [中文](README.zh.md) · [हिन्दी](README.hi.md)
+<h1 align="center">PDF to TXT batch converter</h1>
+
+<p align="center">
+  <b>Extraire le texte de fichiers PDF en fichiers TXT – hors ligne, par lots.</b><br>
+  Hors ligne · Par lots · Arrière-plan · 11 langues
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/License-Apache--2.0-blue"></a>
+  <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-3DDC84">
+  <a href="../../releases/latest"><img alt="Version 2.0" src="https://img.shields.io/badge/Version-2.0-success"></a>
+  <img alt="No internet permission" src="https://img.shields.io/badge/Internet-not%20required-lightgrey">
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> ·
+  <b>Français</b> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.ru.md">Русский</a> ·
+  <a href="README.zh.md">中文</a> ·
+  <a href="README.hi.md">हिन्दी</a>
+</p>
+
+---
 
 **PDF → TXT** est une application Android qui extrait le texte intégré de fichiers PDF et l'enregistre en fichiers `.txt` UTF-8 – un fichier, plusieurs fichiers ou un dossier entier (sous-dossiers compris) en une fois. Tout se passe sur l'appareil : l'application n'a pas d'autorisation d'accès à internet.
 
-**Téléchargement :** l'APK se trouve sur la [page des versions](../../releases/latest). Android 7.0 ou plus récent.
+**Téléchargement :** l'APK se trouve sur la [page des versions](../../releases/latest). Nécessite Android 7.0 ou plus récent.
 
 ## Captures d'écran
 
