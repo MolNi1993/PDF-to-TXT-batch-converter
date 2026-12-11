@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+app/build/
+captures/
+local.properties
+*.iml
+.DS_Store
+
+# Signing data – never publish
+github-signing.properties
+*.jks
+*.keystore
+*.p12
